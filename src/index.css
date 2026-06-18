@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cinzel", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-system-bg: #0A0A0F;
+  --color-system-card: #12111A;
+  --color-system-border: rgba(201, 168, 76, 0.12);
+  --color-system-gold: #C9A84C;
+  --color-system-lavender: #8B7FD4;
+  --color-system-text-main: #EDE8D8;
+  --color-system-text-muted: #6B6580;
+  
+  --color-rank-e: #6B6580;
+  --color-rank-d: #4A7C59;
+  --color-rank-c: #4A6FA5;
+  --color-rank-b: #8B7FD4;
+  --color-rank-a: #C9A84C;
+  --color-rank-s: #FF6B35;
+  --color-rank-ss: #FF2020;
+
+  --color-rpg-gold: #C9A84C;
+}
+
+@layer utilities {
+  .animate-sss-glow {
+    animation: sss-glow 3s infinite alternate;
+  }
+  @keyframes sss-glow {
+    0% { box-shadow: 0 0 10px rgba(139, 127, 212, 0.2); border-color: rgba(139, 127, 212, 0.2); }
+    100% { box-shadow: 0 0 30px rgba(139, 127, 212, 0.6); border-color: #8B7FD4; }
+  }
+  
+  .rpg-glow-amber {
+    box-shadow: 0 0 15px rgba(201, 168, 76, 0.25);
+  }
+
+  .animate-terminal-blink {
+    animation: terminal-blink 1s step-end infinite;
+  }
+  @keyframes terminal-blink {
+    50% { opacity: 0; }
+  }
+
+  .animate-danger-pulse {
+    animation: border-danger-pulse 1s ease-in-out infinite;
+  }
+  @keyframes border-danger-pulse {
+    0%, 100% { border-color: rgba(255, 32, 32, 0.15); }
+    50% { border-color: rgba(255, 32, 32, 0.6); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-system-bg text-system-text-main font-sans antialiased;
+    background-color: #0A0A0F;
+  }
+}
+
+.system-card {
+  background-color: #12111A;
+  border: 1px solid rgba(201, 168, 76, 0.12);
+  border-radius: 4px;
+}
+
+.system-button {
+  @apply px-4 py-2 font-mono text-xs uppercase tracking-widest transition-all active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+  border-radius: 2px;
+}
+
+.system-input {
+  @apply w-full bg-[#12111A] border border-[rgba(201,168,76,0.15)] px-4 py-2 text-sm text-[#EDE8D8] focus:outline-none focus:ring-1 focus:ring-[#C9A84C]/40 focus:border-[#C9A84C] transition-all placeholder-[#6B6580] font-mono;
+  border-radius: 2px;
+}
+
+.progress-container {
+  @apply w-full h-2 bg-[#12111A] overflow-hidden border border-white/5;
+  border-radius: 2px;
+}
+
+.progress-fill {
+  @apply h-full transition-all duration-500 ease-out;
+  border-radius: 2px;
+}
+
+/* Glass effect for RPG tech dark theme */
+.glass {
+  background-color: rgba(18, 17, 26, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 168, 76, 0.15);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 168, 76, 0.3);
+}

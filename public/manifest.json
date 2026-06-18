@@ -1,0 +1,21 @@
+{
+  "short_name": "SystemRPG",
+  "name": "Leveling System RPG",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/pixel-art/png?seed=System&backgroundColor=0f172a",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/pixel-art/png?seed=System&backgroundColor=0f172a",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#f8fafc"
+}

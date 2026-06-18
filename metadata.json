@@ -1,0 +1,6 @@
+{
+  "name": "Heroic Life",
+  "description": "RPG-style life management system with an AI-driven System Voice that monitors your progress and issues secret challenges.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
